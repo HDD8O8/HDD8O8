@@ -1,16 +1,17 @@
-## Hi there 👋
+# Moin, ich bin Henning 
 
-<!--
-**HDD8O8/HDD8O8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich werde **Fachinformatiker für Anwendungsentwicklung** (Umschulung) und suche **ab 25.01.2027 einen Praktikumsplatz** im Raum Hameln/Hannover.
 
-Here are some ideas to get you started:
+Mein Ansatz: Ich will Code verstehen, nicht nur erzeugen. 
+Saubere Struktur (Clean Code), Tests und gute Dokumentation sind für mich die Grundlage, um KI-Werkzeuge beim Programmieren sinnvoll und kontrolliert einzusetzen (Agentic Coding).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projekte
+| Projekt | Worum es geht | Stand |
+|---|---|---|
+| **homelab** | Heimnetz als Übungsfeld: Netzplan, segmentierte Netze (VLANs), Monitoring und ein abgeschottetes Übungsnetz | im Aufbau |
+| **Smart Home & Energie** | Gebäudeautomation im eigenen Haus: KNX und Home Assistant, als Nächstes PV, SG Ready und Energiemessung | geplant |
+| **Lokales KI-Labor** | Sprachmodelle lokal betreiben und nach Messwerten vergleichen statt nach Gefühl | läuft |
+| **Geister-App** | objektorientiertes Programm, selbst geschrieben, mit UML-Entwurf | in Arbeit |
+| **Security-Labor** | Server härten und Angriffe in einem abgeschotteten Netz erkennen | geplant |
+## Womit ich arbeite
+Python · SQL · C++ (Arduino) · Git · Linux · Netzwerke · UML · Home Assistant · KNX
